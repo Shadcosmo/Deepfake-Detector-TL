@@ -85,6 +85,10 @@ Put your own `sample.mp4` and `sample.jpg` in `data/`, or record them with `pyth
 
 Sample data: a public-domain NASA astronaut portrait (bundled with scikit-image) and a 10-second video made from it with a slow zoom (1 frame/second sampled). Faces were detected and cropped in the video frames and in the single photo, and a blank image with no face was handled gracefully with a skip message. Personal webcam recordings are kept out of the repository for privacy.
 
+## Run on Google Colab
+
+Open `notebooks/Week1_Colab.ipynb` in Google Colab (File > Upload notebook). Run the cells in order: the notebook clones this repo, installs the libraries, lets you upload any video, then extracts frames, detects and crops faces, shows the results and offers a zip download. A free GPU can be enabled from Runtime > Change runtime type.
+
 ## Concepts Learned
 
 **Images as pixels and tensors.** A digital image is a grid of pixels. A colour image is stored as a 3D array of shape H x W x 3 (height, width, channels), each value 0-255. PyTorch models expect a tensor of shape C x H x W with float values, usually scaled to [0, 1] and normalised, plus a batch dimension, so the model sees N x C x H x W.
